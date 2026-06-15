@@ -26,8 +26,6 @@ yarn-error.*
 *.log
 
 # Environment & secrets
-.env
-.env.*
 !.env.example
 
 # macOS
@@ -48,7 +46,6 @@ Desktop.ini
 .idea/
 *.swp
 *.swo
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 
@@ -76,3 +73,4 @@ DerivedData/
 tmp/
 temp/
 *.tmp
+config.bat
